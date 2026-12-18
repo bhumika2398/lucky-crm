@@ -50,8 +50,8 @@ export function Banner({ image, label, title, text, href, link }) {
   );
 }
 
-export function Testimonials() {
-  const { testimonials } = getCatalog();
+export async function Testimonials() {
+  const { testimonials } = await getCatalog();
   return (
     <div className="grid gap-5 md:grid-cols-3">
       {testimonials.map((t) => (

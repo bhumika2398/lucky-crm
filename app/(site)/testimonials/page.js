@@ -5,8 +5,8 @@ import { wa } from "@/lib/site";
 
 export const metadata = { title: "Testimonials" };
 
-export default function TestimonialsPage() {
-  const { testimonials } = getCatalog();
+export default async function TestimonialsPage() {
+  const { testimonials } = await getCatalog();
   return (
     <section className={`${wrap} py-12`}>
       <Heading as="h1" kicker="Testimonials" title="What customers say" />

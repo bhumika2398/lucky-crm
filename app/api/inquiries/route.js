@@ -11,7 +11,7 @@ export async function POST(req) {
   if (recent.length >= 5) return Response.json({ error: "Too many requests. Please call or WhatsApp us." }, { status: 429 });
   hits.set(ip, [...recent, Date.now()]);
   try {
-    const partner = b.ref ? get("SELECT id FROM partners WHERE referral_code=? AND status='active'", String(b.ref).toUpperCase()) : null;
-    return Response.json({ ok: true, ref: createInquiry(b, partner?.id ?? null) });
+    const partner = b.ref ? await get("SELECT id FROM partners WHERE referral_code=? AND status='active'", String(b.ref).toUpperCase()) : null;
+    return Response.json({ ok: true, ref: await createInquiry(b, partner?.id ?? null) });
   } catch (e) { return Response.json({ error: e.message }, { status: e.status || 500 }); }
 }

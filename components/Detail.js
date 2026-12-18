@@ -12,8 +12,8 @@ import { WishlistButton } from "./wishlist";
 const title = "mt-8 font-display text-xl uppercase";
 
 // Shared layout for service and package detail pages.
-export default function Detail({ item, back, backLabel }) {
-  const { addons } = getCatalog();
+export default async function Detail({ item, back, backLabel }) {
+  const { addons } = await getCatalog();
   return (
     <>
       <section className={`${wrap} grid items-start gap-10 py-12 lg:grid-cols-2`}>

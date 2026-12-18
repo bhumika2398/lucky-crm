@@ -15,8 +15,8 @@ const steps = [
   ["Celebrate", "We coordinate the setup for your day."],
 ];
 
-export default function About() {
-  const { categories } = getCatalog();
+export default async function About() {
+  const { categories } = await getCatalog();
   return (
     <>
       <section className={`${wrap} pt-6`}>

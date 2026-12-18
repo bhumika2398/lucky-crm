@@ -5,8 +5,8 @@ import { CatalogProvider } from "@/components/catalog-context";
 import RefCapture from "@/components/RefCapture";
 import { getCatalogData } from "@/lib/store";
 
-export default function SiteLayout({ children }) {
-  const catalog = getCatalogData();
+export default async function SiteLayout({ children }) {
+  const catalog = await getCatalogData();
   return (
     <CatalogProvider catalog={catalog}>
       <RefCapture />

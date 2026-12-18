@@ -2,40 +2,39 @@ import Link from "next/link";
 import LiveRefresh from "@/components/crm/LiveRefresh";
 import { Avatar, Badge, Card, Empty, Icon, PageHead, Stat } from "@/components/crm/kit";
 import { requireUser } from "@/lib/auth";
-import { runReminders, dispatchReminders } from "@/lib/crm";
+import { liveTick } from "@/lib/crm";
 import { all, get, STAGES } from "@/lib/db";
 import { fmtDate, inr } from "@/lib/format";
 
-const n = (sql, ...p) => get(sql, ...p).n ?? 0;
+const n = async (sql, ...p) => (await get(sql, ...p)).n ?? 0;
 const QUICK = [["New inquiry", "/admin/inquiries?new=1", "inbox", "from-[#be3455] to-[#e8789a]"], ["New booking", "/admin/bookings?new=1", "cal", "from-[#405e76] to-[#7fa9c4]"], ["Issue stock", "/admin/inventory", "box", "from-[#405e76] to-[#0f766e]"], ["Book artist", "/admin/artists", "star", "from-[#6d4aa8] to-[#be3455]"]];
 
 export default async function Dashboard() {
   const me = await requireUser(["admin"]);
-  dispatchReminders(); runReminders();
+  await liveTick(); // reminders and alerts, throttled
   const today = new Date().toISOString().slice(0, 10);
-  const total = n("SELECT COUNT(*) n FROM inquiries"), won = n("SELECT COUNT(*) n FROM bookings WHERE status<>'cancelled'");
-  const months = all("SELECT substr(created_at,1,7) m, SUM(amount) a FROM payments WHERE status='paid' GROUP BY m ORDER BY m DESC LIMIT 6").reverse();
+  // All queries are sent together, so the page waits for one round trip instead of seventeen.
+  const [total, won, monthsRaw, byStatus, funnel, events, feed, reminders, bookingItems, vendors, partners, live, newInq, openBk, noQuote, collected, balance] = await Promise.all([
+    n("SELECT COUNT(*) n FROM inquiries"), n("SELECT COUNT(*) n FROM bookings WHERE status<>'cancelled'"), all("SELECT substr(created_at,1,7) m, SUM(amount) a FROM payments WHERE status='paid' GROUP BY m ORDER BY m DESC LIMIT 6"), all("SELECT status, COUNT(*) c FROM bookings GROUP BY status"),
+    Promise.all(["new", "in_progress", "responded", "closed"].map(async (st) => [st, await n("SELECT COUNT(*) n FROM inquiries WHERE status=?", st)])),
+    all("SELECT * FROM bookings WHERE status IN ('pending','confirmed') AND event_date>=? ORDER BY event_date LIMIT 5", today), all("SELECT * FROM notifications WHERE audience='admin' ORDER BY id DESC LIMIT 7"), all("SELECT * FROM reminders WHERE status='pending' ORDER BY due_at LIMIT 4"), all("SELECT items FROM bookings WHERE status<>'cancelled'"), all("SELECT v.name, COUNT(b.id) jobs FROM vendors v LEFT JOIN bookings b ON b.vendor_id=v.id AND b.status IN ('pending','confirmed') GROUP BY v.id ORDER BY jobs DESC LIMIT 4"), all("SELECT p.name, COUNT(b.id) bookings, COALESCE(SUM(b.paid),0)*p.commission_pct/100 earned FROM partners p LEFT JOIN bookings b ON b.partner_id=p.id GROUP BY p.id ORDER BY bookings DESC LIMIT 4"), all("SELECT id,ref,name,stage FROM bookings WHERE status IN ('pending','confirmed') ORDER BY stage DESC LIMIT 4"),
+    n("SELECT COUNT(*) n FROM inquiries WHERE status='new'"), n("SELECT COUNT(*) n FROM bookings WHERE status IN ('pending','confirmed')"), n("SELECT COUNT(*) n FROM bookings WHERE total IS NULL AND status<>'cancelled'"), n("SELECT COALESCE(SUM(paid),0) n FROM bookings WHERE status<>'cancelled'"), n("SELECT COALESCE(SUM(total-paid),0) n FROM bookings WHERE status IN ('pending','confirmed') AND total IS NOT NULL"),
+  ]);
+    const months = monthsRaw.reverse();
   const max = Math.max(1, ...months.map((m) => m.a));
-  const byStatus = all("SELECT status, COUNT(*) c FROM bookings GROUP BY status"); const bTotal = byStatus.reduce((s, x) => s + x.c, 0) || 1;
+  const bTotal = byStatus.reduce((s, x) => s + x.c, 0) || 1;
   const COL = { pending: "#f2b84b", confirmed: "#405e76", completed: "#0f766e", cancelled: "#be3455" };
   let acc = 0; const donut = byStatus.map((s) => { const a = acc, b = acc + (s.c / bTotal) * 100; acc = b; return `${COL[s.status] || "#999"} ${a}% ${b}%`; }).join(",");
-  const funnel = ["new", "in_progress", "responded", "closed"].map((s) => [s, n("SELECT COUNT(*) n FROM inquiries WHERE status=?", s)]);
-  const events = all("SELECT * FROM bookings WHERE status IN ('pending','confirmed') AND event_date>=? ORDER BY event_date LIMIT 5", today);
-  const feed = all("SELECT * FROM notifications WHERE audience='admin' ORDER BY id DESC LIMIT 7");
-  const reminders = all("SELECT * FROM reminders WHERE status='pending' ORDER BY due_at LIMIT 4");
-  const tally = {}; for (const b of all("SELECT items FROM bookings WHERE status<>'cancelled'")) for (const i of JSON.parse(b.items || "[]")) tally[i.name] = (tally[i.name] || 0) + i.qty;
+          const tally = {}; for (const b of bookingItems) for (const i of JSON.parse(b.items || "[]")) tally[i.name] = (tally[i.name] || 0) + i.qty;
   const top = Object.entries(tally).sort((a, b) => b[1] - a[1]).slice(0, 5);
-  const vendors = all("SELECT v.name, COUNT(b.id) jobs FROM vendors v LEFT JOIN bookings b ON b.vendor_id=v.id AND b.status IN ('pending','confirmed') GROUP BY v.id ORDER BY jobs DESC LIMIT 4");
-  const partners = all("SELECT p.name, COUNT(b.id) bookings, COALESCE(SUM(b.paid),0)*p.commission_pct/100 earned FROM partners p LEFT JOIN bookings b ON b.partner_id=p.id GROUP BY p.id ORDER BY bookings DESC LIMIT 4");
-  const live = all("SELECT id,ref,name,stage FROM bookings WHERE status IN ('pending','confirmed') ORDER BY stage DESC LIMIT 4");
-  return (<>
+        return (<>
     <PageHead title={`Welcome back, ${me.name?.split(" ")[0] || "Admin"}`} sub="Here is what is happening across Oneclickbylucky right now."><LiveRefresh /></PageHead>
     <div className="mb-6 grid grid-cols-2 gap-3 md:grid-cols-4">{QUICK.map(([l, h, i, g]) => <Link key={l} href={h} className="glass group flex items-center gap-3 rounded-2xl p-3 transition hover:-translate-y-0.5"><span className={`grid size-10 place-items-center rounded-xl bg-gradient-to-br text-white shadow ${g}`}><Icon n={i} className="size-5" /></span><span className="text-sm font-semibold leading-tight">{l}</span></Link>)}</div>
     <div className="mb-6 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
-      <Stat accent="rose" label="New inquiries" value={n("SELECT COUNT(*) n FROM inquiries WHERE status='new'")} icon="inbox" hint="Reply within 2 hours" />
-      <Stat accent="blue" label="Open bookings" value={n("SELECT COUNT(*) n FROM bookings WHERE status IN ('pending','confirmed')")} icon="cal" hint={`${n("SELECT COUNT(*) n FROM bookings WHERE total IS NULL AND status<>'cancelled'")} awaiting a quote`} />
-      <Stat accent="teal" label="Collected" value={inr(n("SELECT COALESCE(SUM(paid),0) n FROM bookings WHERE status<>'cancelled'"))} icon="card" hint="All payments received" />
-      <Stat accent="amber" label="Balance outstanding" value={inr(n("SELECT COALESCE(SUM(total-paid),0) n FROM bookings WHERE status IN ('pending','confirmed') AND total IS NOT NULL"))} icon="tag" />
+      <Stat accent="rose" label="New inquiries" value={newInq} icon="inbox" hint="Reply within 2 hours" />
+      <Stat accent="blue" label="Open bookings" value={openBk} icon="cal" hint={`${noQuote} awaiting a quote`} />
+      <Stat accent="teal" label="Collected" value={inr(collected)} icon="card" hint="All payments received" />
+      <Stat accent="amber" label="Balance outstanding" value={inr(balance)} icon="tag" />
     </div>
     <div className="grid gap-6 lg:grid-cols-3">
       <Card title="Collections by month" className="lg:col-span-2">

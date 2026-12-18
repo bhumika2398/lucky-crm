@@ -12,8 +12,8 @@ import { getCatalog } from "@/lib/store";
 
 const section = `${wrap} py-14`;
 
-export default function Home() {
-  const { addons, categories, packages, popular, services, gallery, testimonials, offers } = getCatalog();
+export default async function Home() {
+  const { addons, categories, packages, popular, services, gallery, testimonials, offers } = await getCatalog();
   return (
     <>
       <Hero />

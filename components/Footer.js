@@ -8,8 +8,8 @@ const column = "flex flex-col items-start gap-2";
 const head = "mb-2 font-display text-sm font-semibold uppercase tracking-wide";
 
 // The closing call to action and footer, shown on every page.
-export default function Footer() {
-  const { categories } = getCatalog();
+export default async function Footer() {
+  const { categories } = await getCatalog();
   return (
     <footer className="mt-auto bg-brand text-white">
       <div className="border-b border-sky/40 px-4 py-16 text-center">

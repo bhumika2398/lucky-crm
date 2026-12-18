@@ -10,8 +10,8 @@ export const metadata = { title: "Today" };
 export default async function Staff() {
   const me = await requireUser(["staff"]);
   const today = localDay(), end = localDay(14);
-  const events = all("SELECT id,ref,name,phone,event_type,event_date,venue,stage,status FROM bookings WHERE status IN ('pending','confirmed') AND event_date>=? AND event_date<=? ORDER BY event_date", today, end);
-  const out = outstanding(), acts = artistDays().filter((d) => d.status !== "cancelled"), low = stockItems().filter((i) => i.available <= i.min_qty);
+  const events = await all("SELECT id,ref,name,phone,event_type,event_date,venue,stage,status FROM bookings WHERE status IN ('pending','confirmed') AND event_date>=? AND event_date<=? ORDER BY event_date", today, end);
+  const out = await outstanding(), acts = (await artistDays()).filter((d) => d.status !== "cancelled"), low = (await stockItems()).filter((i) => i.available <= i.min_qty);
   return (<>
     <PageHead title={`Hello, ${me.name?.split(" ")[0] || "team"}`} sub="Your events for the next two weeks."><LiveRefresh /></PageHead>
     <div className="mb-6 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">

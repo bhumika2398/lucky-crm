@@ -13,8 +13,8 @@ export async function POST(request) {
   if (!String(c.name || "").trim() || String(c.phone || "").replace(/\D/g, "").length < 10) return fail("Please enter your name and a valid phone number.");
   try {
     const me = await currentUser();
-    const partner = body.ref ? get("SELECT id FROM partners WHERE referral_code=? AND status='active'", String(body.ref).toUpperCase()) : null;
-    const booking = makeBooking(c, body.lines.filter(Boolean), body.code, { userId: me?.role === "customer" ? me.id : null, partnerId: partner?.id ?? null });
+    const partner = body.ref ? await get("SELECT id FROM partners WHERE referral_code=? AND status='active'", String(body.ref).toUpperCase()) : null;
+    const booking = await makeBooking(c, body.lines.filter(Boolean), body.code, { userId: me?.role === "customer" ? me.id : null, partnerId: partner?.id ?? null });
     const out = { ref: booking.ref, bookingId: booking.id, total: booking.total, discount: booking.discount, needsQuote: booking.total == null };
     if (body.pay && razorpay() && booking.total != null) Object.assign(out, await createPaymentOrder(booking, body.mode === "full" ? "full" : "advance"));
     return Response.json(out);

@@ -11,7 +11,7 @@ export const dynamicParams = false;
 
 const find = async (params) => {
   const { category } = await params;
-  return getCatalog().categories.find((c) => c.slug === category);
+  return (await getCatalog()).categories.find((c) => c.slug === category);
 };
 
 export async function generateMetadata({ params }) {
@@ -39,7 +39,7 @@ export default async function Category({ params }) {
       </section>
       <section className={`${wrap} py-14`}>
         <Heading kicker="What we offer" title="Choose your services" />
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">{getCatalog().services.filter((s) => s.category === c.slug).map((s) => <ItemCard key={s.id} item={s} />)}</div>
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">{(await getCatalog()).services.filter((s) => s.category === c.slug).map((s) => <ItemCard key={s.id} item={s} />)}</div>
       </section>
       <Banner image="/images/about.jpg" label="Need more than one?" title="Combine services in one order" text="Add services, packages and extras to your cart and send them together." href="/services" link="Explore all services" />
     </>

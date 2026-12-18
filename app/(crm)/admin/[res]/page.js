@@ -11,9 +11,9 @@ export async function generateMetadata({ params }) { const { res } = await param
 export default async function Page({ params, searchParams }) {
   const { res } = await params; const sp = await searchParams;
   const cfg = resources[res]; if (!cfg) notFound();
-  ready();
+  await ready();
   const refs = {};
-  for (const f of cfg.fields) if (f.t === "ref") refs[f.ref] = all(`SELECT id,${f.val},${f.show} FROM ${resources[f.ref].table} ORDER BY ${f.show}`);
-  const counts = res === "categories" ? Object.fromEntries(all("SELECT category,COUNT(*) n FROM services GROUP BY category").map((x) => [x.category, x.n])) : {};
-  return (<><PageHead title={cfg.plural} sub={SUB[res]} /><ResourceManager key={`${res}${sp.add || ""}${sp.q || ""}`} cfg={{ ...cfg, key: res }} initial={list(res)} refs={refs} initialQ={sp.q || ""} addDefaults={sp.add ? { category: sp.add } : null} counts={counts} /></>);
+  for (const f of cfg.fields) if (f.t === "ref") refs[f.ref] = await all(`SELECT id,${f.val},${f.show} FROM ${resources[f.ref].table} ORDER BY ${f.show}`);
+  const counts = res === "categories" ? Object.fromEntries((await all("SELECT category,COUNT(*) n FROM services GROUP BY category")).map((x) => [x.category, x.n])) : {};
+  return (<><PageHead title={cfg.plural} sub={SUB[res]} /><ResourceManager key={`${res}${sp.add || ""}${sp.q || ""}`} cfg={{ ...cfg, key: res }} initial={await list(res)} refs={refs} initialQ={sp.q || ""} addDefaults={sp.add ? { category: sp.add } : null} counts={counts} /></>);
 }

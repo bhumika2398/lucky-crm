@@ -4,7 +4,7 @@ import { getCatalog } from "@/lib/store";
 
 export const dynamicParams = false;
 
-const find = async (params) => getCatalog().findItem(`package/${(await params).slug}`);
+const find = async (params) => (await getCatalog()).findItem(`package/${(await params).slug}`);
 
 export async function generateMetadata({ params }) {
   const item = await find(params);

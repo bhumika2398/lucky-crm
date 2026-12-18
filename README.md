@@ -1,11 +1,11 @@
 # Oneclickbylucky: website + CRM
 
-Next.js 16 + Tailwind. One app serves the public website and the CRM. Data is in SQLite (`data/crm.db`, built-in `node:sqlite`, Node 22.5+).
+Next.js 16 + Tailwind. One app serves the public website and the CRM. Data is in Supabase Postgres (`pg` driver; tables are created automatically on first start). Uploaded images are stored in the database too.
 
 ## Run
 
     npm install
-    cp .env.example .env.local     # set ADMIN_EMAIL / ADMIN_PASSWORD for production
+    cp .env.example .env.local     # set DATABASE_URL (Supabase), and ADMIN_EMAIL / ADMIN_PASSWORD for production
     npm run dev                    # http://localhost:3000
 
 Dev default admin: admin@oneclickbylucky.local / ChangeMe@123 (you are forced to change it on first login).
@@ -34,7 +34,8 @@ Prices are always recomputed on the server. Verify + webhook both record payment
 Generated automatically when the admin dashboard loads. For daily runs call `GET /api/cron?key=CRON_SECRET` from any scheduler.
 
 ## Before going live
-- Host on a server with a persistent disk (set DATA_DIR) or swap lib/db.js to Postgres and /api/upload to Cloudinary/S3. Serverless hosts lose local files.
+- Set DATABASE_URL in your host's environment settings. On hosts without IPv6 (Vercel) use Supabase's Session pooler string, not the direct one.
+- Set DEMO_DATA=off so the sample customers, bookings, inventory and artists are not created in your live database.
 - Put the site behind HTTPS (cookies are Secure in production).
 - Have the business review the policy text in lib/site.js.
 - Not built: SMS/email delivery of notifications, Google/phone OTP sign-in.

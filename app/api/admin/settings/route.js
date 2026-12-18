@@ -6,6 +6,6 @@ export async function POST(req) {
   const b = await req.json().catch(() => ({}));
   const n = Math.round(Number(b.advance_percent));
   if (!(n >= 1 && n <= 100)) return Response.json({ error: "Enter a percentage from 1 to 100." }, { status: 400 });
-  setSetting("advance_percent", n);
+  await setSetting("advance_percent", n);
   return Response.json({ ok: true });
 }

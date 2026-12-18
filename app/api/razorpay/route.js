@@ -12,8 +12,8 @@ export async function POST(req) {
   const ev = JSON.parse(raw);
   const p = ev.payload?.payment?.entity;
   if (p && (ev.event === "payment.captured" || ev.event === "order.paid")) {
-    const pay = get("SELECT * FROM payments WHERE rp_order_id=?", p.order_id);
-    if (pay) recordPayment(pay.booking_id, { amount: p.amount / 100, rpOrder: p.order_id, rpPayment: p.id, method: p.method || "razorpay" });
+    const pay = await get("SELECT * FROM payments WHERE rp_order_id=?", p.order_id);
+    if (pay) await recordPayment(pay.booking_id, { amount: p.amount / 100, rpOrder: p.order_id, rpPayment: p.id, method: p.method || "razorpay" });
   }
   return Response.json({ ok: true });
 }

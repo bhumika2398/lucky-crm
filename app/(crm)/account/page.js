@@ -8,7 +8,7 @@ import { STAGES } from "@/lib/stages";
 export const metadata = { title: "My bookings" };
 export default async function Page() {
   const u = await requireUser(["customer"]);
-  const rows = all("SELECT * FROM bookings WHERE user_id=? OR (email<>'' AND email=?) ORDER BY id DESC", u.id, u.email);
+  const rows = await all("SELECT * FROM bookings WHERE user_id=? OR (email<>'' AND email=?) ORDER BY id DESC", u.id, u.email);
   return (<><PageHead title={`Hello, ${u.name?.split(" ")[0] || "there"}`} sub="Track every celebration we are planning for you.">
     <Link href="/services" className="rounded-lg border border-brand bg-brand px-4 py-2 font-display text-xs font-semibold uppercase tracking-wider text-sky">Book another event</Link></PageHead>
     {rows.length ? <div className="grid gap-4 md:grid-cols-2">{rows.map((b) => (

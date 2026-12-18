@@ -6,8 +6,8 @@ import { getCatalog } from "@/lib/store";
 
 export const metadata = { title: "Services" };
 
-export default function Services() {
-  const { categories, services } = getCatalog();
+export default async function Services() {
+  const { categories, services } = await getCatalog();
   return (
     <>
       <section className="relative text-white">

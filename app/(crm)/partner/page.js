@@ -7,10 +7,10 @@ import { all, get } from "@/lib/db";
 export const metadata = { title: "Tie-up dashboard" };
 export default async function Page() {
   const u = await requireUser(["partner"]);
-  const p = get("SELECT * FROM partners WHERE user_id=?", u.id);
+  const p = await get("SELECT * FROM partners WHERE user_id=?", u.id);
   if (!p) return <><PageHead title="Tie-up dashboard" /><Empty>Your login is not linked to a partner profile yet. Ask the admin to use this email ({u.email}) on your partner record.</Empty></>;
-  const leads = all("SELECT ref,name,event_type,event_date,status,created_at FROM inquiries WHERE partner_id=? ORDER BY id DESC", p.id);
-  const bookings = all("SELECT ref,name,event_type,event_date,total,paid,status FROM bookings WHERE partner_id=? AND status<>'cancelled' ORDER BY id DESC", p.id);
+  const leads = await all("SELECT ref,name,event_type,event_date,status,created_at FROM inquiries WHERE partner_id=? ORDER BY id DESC", p.id);
+  const bookings = await all("SELECT ref,name,event_type,event_date,total,paid,status FROM bookings WHERE partner_id=? AND status<>'cancelled' ORDER BY id DESC", p.id);
   const earned = Math.round(bookings.reduce((s, b) => s + b.paid, 0) * p.commission_pct / 100);
   const site = process.env.NEXT_PUBLIC_SITE_URL || "";
   return (<><PageHead title={p.name} sub="Your referrals and commission with Oneclickbylucky." />

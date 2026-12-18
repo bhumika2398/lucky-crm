@@ -4,8 +4,8 @@ import { getCatalog } from "@/lib/store";
 
 export const metadata = { title: "Add-ons" };
 
-export default function AddOns() {
-  const { addons, activities } = getCatalog();
+export default async function AddOns() {
+  const { addons, activities } = await getCatalog();
   return (
     <section className={`${wrap} py-12`}>
       <Heading as="h1" kicker="Extras" title="Add-ons" text="Add these to any package or service in your cart." />
