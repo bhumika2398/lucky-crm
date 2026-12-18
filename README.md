@@ -5,7 +5,7 @@ Next.js 16 + Tailwind. One app serves the public website and the CRM. Data is in
 ## Run
 
     npm install
-    cp .env.example .env.local     # set DATABASE_URL (Supabase), and ADMIN_EMAIL / ADMIN_PASSWORD for production
+    cp .env.example .env           # set DATABASE_URL (Supabase), and ADMIN_EMAIL / ADMIN_PASSWORD for production
     npm run dev                    # http://localhost:3000
 
 Dev default admin: admin@oneclickbylucky.local / ChangeMe@123 (you are forced to change it on first login).
@@ -26,7 +26,7 @@ The website reads its catalogue, gallery, FAQs, reviews and offers from the data
 `lib/catalog.seed.js` is only used once to fill an empty database.
 
 ## Razorpay (test mode first)
-Set in .env.local: PAYMENTS_ENABLED=true, RAZORPAY_KEY_ID, RAZORPAY_KEY_SECRET, RAZORPAY_WEBHOOK_SECRET.
+Set in .env: PAYMENTS_ENABLED=true, RAZORPAY_KEY_ID, RAZORPAY_KEY_SECRET, RAZORPAY_WEBHOOK_SECRET.
 In Razorpay Dashboard add a webhook to `https://YOUR-SITE/api/razorpay` for payment.captured and order.paid.
 Prices are always recomputed on the server. Verify + webhook both record payments and are idempotent.
 
