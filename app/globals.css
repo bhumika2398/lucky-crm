@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Three colours only: maroon, powder blue and white. */
+  --color-brand: #470105;
+  --color-brand-dark: #470105;
+  --color-sky: #a1c5da;
+  --color-sky-deep: #405e76; /* deeper shade of the blue, for text on white */
+  --color-white: #ffffff;
+  --color-ink: #470105; /* text */
+  --font-sans: var(--font-oswald);
+  --font-display: var(--font-oswald);
+  --font-serif: var(--font-instrument);
+  --animate-marquee: marquee 35s linear infinite;
+
+  @keyframes marquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+/* Type: light, slightly spaced Oswald for text; bold capitals for headings;
+   Instrument Serif italic for the script lines. */
+@layer base {
+  body {
+    font-weight: 300;
+    letter-spacing: 0.04em;
+    word-spacing: 0.06em;
+  }
+  h1, h2, h3 {
+    color: var(--color-brand);
+  }
+  /* On dark backgrounds the heading takes the light text colour instead. */
+  .text-white :is(h1, h2, h3) {
+    color: inherit;
+  }
+}
+
+/* Outside the layer so these win over the font classes on each heading. */
+h1, h2, h3 {
+  font-family: var(--font-oswald), "Arial Narrow", sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0;
+  word-spacing: normal;
+}
+.script,
+:is(h1, h2) > span {
+  font-family: var(--font-instrument), serif;
+  font-style: italic;
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: 0;
+}
+:is(h1, h2) > span {
+  font-size: 1.15em;
+}
+
+/* Two-tone headings: darker blue script words on white, baby blue on crimson. */
+.script,
+:is(h1, h2) > span {
+  color: var(--color-sky-deep);
+}
+.text-white .script,
+.text-white :is(h1, h2) > span {
+  color: var(--color-sky);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* ---- CRM glassmorphism ---- */
+.crm-bg { position: relative; background: linear-gradient(135deg, #f7e9ec 0%, #e8f0f6 55%, #f9eede 100%); }
+.crm-blobs { position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
+.crm-blobs i { position: absolute; border-radius: 9999px; filter: blur(80px); opacity: .55; animation: drift 18s ease-in-out infinite alternate; }
+.crm-blobs i:nth-child(1) { width: 38rem; height: 38rem; left: -8rem; top: -10rem; background: #d96a8a; }
+.crm-blobs i:nth-child(2) { width: 34rem; height: 34rem; right: -6rem; top: 10%; background: #a1c5da; animation-delay: -6s; }
+.crm-blobs i:nth-child(3) { width: 30rem; height: 30rem; left: 35%; bottom: -12rem; background: #f3c98b; animation-delay: -12s; }
+@keyframes drift { to { transform: translate(60px, 40px) scale(1.12); } }
+.glass { background: rgb(255 255 255 / .55); backdrop-filter: blur(18px) saturate(1.4); -webkit-backdrop-filter: blur(18px) saturate(1.4); border: 1px solid rgb(255 255 255 / .75); box-shadow: 0 8px 32px rgb(71 1 5 / .10), inset 0 1px 0 rgb(255 255 255 / .6); }
+.glass-strong { background: rgb(255 255 255 / .82); backdrop-filter: blur(24px) saturate(1.5); -webkit-backdrop-filter: blur(24px) saturate(1.5); border: 1px solid rgb(255 255 255 / .9); }
+.glass-dark { background: linear-gradient(180deg, rgb(71 1 5 / .92), rgb(46 2 8 / .94)); backdrop-filter: blur(18px); border-right: 1px solid rgb(255 255 255 / .12); }
+@keyframes toastin { from { transform: translateY(12px); opacity: 0; } }
+.toast-in { animation: toastin .3s ease-out; }
