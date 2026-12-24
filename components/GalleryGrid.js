@@ -6,7 +6,10 @@ import ImageSlot from "./ImageSlot";
 import { chip } from "./ui";
 
 export default function GalleryGrid() {
-  const { gallery, galleryFilters } = useCatalog();
+  const catalog = useCatalog();
+  // The original blue and red sample photos stay on the home page only.
+  const gallery = catalog.gallery.filter((g) => !g.src.startsWith("/images/new/"));
+  const galleryFilters = [...new Set(gallery.map((g) => g.category))];
   const [filter, setFilter] = useState("All");
   const [active, setActive] = useState(null);
   const dialog = useRef(null);

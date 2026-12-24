@@ -1,0 +1,380 @@
+{
+ "wedding/wedding-planning": [
+  "/images/services/C0.jpg",
+  "/images/services/F138.jpg",
+  "/images/services/F134.jpg",
+  "/images/services/S1_1.jpg"
+ ],
+ "wedding/sangeet-ceremony": [
+  "/images/services/F11.jpg",
+  "/images/services/F8.jpg",
+  "/images/services/S1_2.jpg",
+  "/images/services/S1_3.jpg"
+ ],
+ "wedding/haldi-ceremony": [
+  "/images/services/F16.jpg",
+  "/images/services/F14.jpg",
+  "/images/services/S1_4.jpg",
+  "/images/services/S1_5.jpg"
+ ],
+ "wedding/wedding-reception": [
+  "/images/services/G6_01.jpg",
+  "/images/services/G6_03.jpg",
+  "/images/services/G6_02.jpg",
+  "/images/services/N_t17.jpg"
+ ],
+ "wedding/muhurtham-ceremony": [
+  "/images/services/C19.jpg",
+  "/images/services/F170.jpg",
+  "/images/services/S10.jpg",
+  "/images/services/S13.jpg"
+ ],
+ "wedding/ring-exchange-ceremony": [
+  "/images/services/F130.jpg",
+  "/images/services/C23.jpg",
+  "/images/services/S1_6.jpg",
+  "/images/services/N_t16.jpg"
+ ],
+ "wedding/pre-wedding-shoot": [
+  "/images/services/F145.jpg",
+  "/images/services/F105.jpg",
+  "/images/services/F146.jpg",
+  "/images/services/S2_1.jpg"
+ ],
+ "wedding/proposal-planning-and-setup": [
+  "/images/services/F123.jpg",
+  "/images/services/F108.jpg",
+  "/images/services/S2_2.jpg",
+  "/images/services/N_t18.jpg"
+ ],
+ "family/baby-shower": [
+  "/images/services/F121.jpg",
+  "/images/services/F122.jpg",
+  "/images/services/S2_3.jpg",
+  "/images/services/S2_4.jpg"
+ ],
+ "family/baby-homecoming": [
+  "/images/services/F167.jpg",
+  "/images/services/G3_07.jpg",
+  "/images/services/F168.jpg",
+  "/images/services/S2_5.jpg"
+ ],
+ "family/naming-ceremony": [
+  "/images/services/F0.jpg",
+  "/images/services/S2_6.jpg",
+  "/images/services/S3_1.jpg",
+  "/images/services/S3_2.jpg"
+ ],
+ "family/annaprashan": [
+  "/images/services/F147.jpg",
+  "/images/services/F151.jpg",
+  "/images/services/S3_3.jpg",
+  "/images/services/S3_4.jpg"
+ ],
+ "family/housewarming": [
+  "/images/services/F148.jpg",
+  "/images/services/F33.jpg",
+  "/images/services/S3_5.jpg",
+  "/images/services/S3_6.jpg"
+ ],
+ "family/anniversary-celebration": [
+  "/images/services/F139.jpg",
+  "/images/services/S4_4.jpg",
+  "/images/services/S4_5.jpg",
+  "/images/services/S4_6.jpg"
+ ],
+ "family/inauguration-ceremony": [
+  "/images/services/F28.jpg",
+  "/images/services/F150.jpg",
+  "/images/services/F107.jpg",
+  "/images/services/S5_1.jpg"
+ ],
+ "birthdays/kids-birthday-party": [
+  "/images/services/G3_09.jpg",
+  "/images/services/G3_08.jpg",
+  "/images/services/F2.jpg",
+  "/images/services/S5_2.jpg"
+ ],
+ "birthdays/pet-birthday-celebration": [
+  "/images/services/F1.jpg",
+  "/images/services/F4.jpg",
+  "/images/services/S60.jpg",
+  "/images/services/S5_3.jpg"
+ ],
+ "birthdays/theme-based-celebration": [
+  "/images/services/G3_11.jpg",
+  "/images/services/G3_05.jpg",
+  "/images/services/S5_4.jpg",
+  "/images/services/S5_5.jpg"
+ ],
+ "birthdays/castle-themed-setup": [
+  "/images/services/F128.jpg",
+  "/images/services/G4_14.jpg",
+  "/images/services/S5_6.jpg",
+  "/images/services/S6_1.jpg"
+ ],
+ "birthdays/mermaid-themed-setup": [
+  "/images/services/F126.jpg",
+  "/images/services/S58.jpg",
+  "/images/services/S6_2.jpg",
+  "/images/services/S6_3.jpg"
+ ],
+ "birthdays/kids-activities-and-entertainment": [
+  "/images/services/F127.jpg",
+  "/images/services/S51.jpg",
+  "/images/services/S55.jpg",
+  "/images/services/S6_4.jpg"
+ ],
+ "birthdays/graduation-and-farewell": [
+  "/images/services/S63.jpg",
+  "/images/services/S7_2.jpg",
+  "/images/services/S7_3.jpg",
+  "/images/services/S7_4.jpg"
+ ],
+ "birthdays/carnival": [
+  "/images/services/F117.jpg",
+  "/images/services/S6_5.jpg",
+  "/images/services/S6_6.jpg",
+  "/images/services/S7_1.jpg"
+ ],
+ "corporate/corporate-event": [
+  "/images/services/C24.jpg",
+  "/images/services/F75.jpg",
+  "/images/services/S7_5.jpg",
+  "/images/services/S7_6.jpg"
+ ],
+ "corporate/school-event": [
+  "/images/services/F64.jpg",
+  "/images/services/F62.jpg",
+  "/images/services/T1_1.jpg",
+  "/images/services/T1_2.jpg"
+ ],
+ "decor/backdrop-decorations": [
+  "/images/services/G3_00.jpg",
+  "/images/services/G3_02.jpg",
+  "/images/services/T2_3.jpg",
+  "/images/services/T2_4.jpg"
+ ],
+ "decor/balloon-decorations": [
+  "/images/services/F51.jpg",
+  "/images/services/F44.jpg",
+  "/images/services/F43.jpg",
+  "/images/services/T2_5.jpg"
+ ],
+ "decor/flower-decorations-and-arrangements": [
+  "/images/services/C31.jpg",
+  "/images/services/T2_6.jpg",
+  "/images/services/T3_1.jpg",
+  "/images/services/T3_2.jpg"
+ ],
+ "decor/artificial-flower-decorations": [
+  "/images/services/S35.jpg",
+  "/images/services/T3_3.jpg",
+  "/images/services/T3_4.jpg",
+  "/images/services/T3_5.jpg"
+ ],
+ "decor/flower-rentals": [
+  "/images/services/F104.jpg",
+  "/images/services/T3_6.jpg",
+  "/images/services/T4_1.jpg",
+  "/images/services/T4_2.jpg"
+ ],
+ "decor/customised-themes-and-d-cor": [
+  "/images/services/F129.jpg",
+  "/images/services/T5_1.jpg",
+  "/images/services/T5_2.jpg",
+  "/images/services/T5_3.jpg"
+ ],
+ "decor/festive-lighting": [
+  "/images/services/F140.jpg",
+  "/images/services/S16.jpg",
+  "/images/services/T5_4.jpg",
+  "/images/services/T5_5.jpg"
+ ],
+ "photography/event-photography": [
+  "/images/services/F116.jpg",
+  "/images/services/F118.jpg",
+  "/images/services/T5_6.jpg",
+  "/images/services/T6_1.jpg"
+ ],
+ "catering/food-and-live-catering": [
+  "/images/services/G6_00.jpg",
+  "/images/services/C25.jpg",
+  "/images/services/C13.jpg",
+  "/images/services/N_t20.jpg"
+ ],
+ "catering/live-eateries-and-food-counters": [
+  "/images/services/F156.jpg",
+  "/images/services/F163.jpg",
+  "/images/services/F159.jpg",
+  "/images/services/T8_2.jpg"
+ ],
+ "catering/cooking-experiences-and-activities": [
+  "/images/services/F24.jpg",
+  "/images/services/S29.jpg",
+  "/images/services/S15.jpg",
+  "/images/services/T8_3.jpg"
+ ],
+ "venue/venue-arrangements": [
+  "/images/services/C5.jpg",
+  "/images/services/C33.jpg",
+  "/images/services/F72.jpg",
+  "/images/services/T8_4.jpg"
+ ],
+ "venue/canopies-and-shamianas": [
+  "/images/services/C29.jpg",
+  "/images/services/C17.jpg",
+  "/images/services/S4.jpg",
+  "/images/services/F81.jpg"
+ ],
+ "venue/tent-house-arrangements-and-supplies": [
+  "/images/services/C20.jpg",
+  "/images/services/C22.jpg",
+  "/images/services/C10.jpg",
+  "/images/services/C21.jpg"
+ ],
+ "venue/chairs-and-tables": [
+  "/images/services/G6_04.jpg",
+  "/images/services/C83.jpg",
+  "/images/services/C92.jpg",
+  "/images/services/C94.jpg"
+ ],
+ "venue/side-walls-and-tent-structures": [
+  "/images/services/C34.jpg",
+  "/images/services/S36.jpg",
+  "/images/services/C9.jpg",
+  "/images/services/T9_2.jpg"
+ ],
+ "sound-lighting/sound-system": [
+  "/images/services/S6.jpg",
+  "/images/services/S43.jpg",
+  "/images/services/T9_3.jpg",
+  "/images/services/T9_4.jpg"
+ ],
+ "sound-lighting/led-lights": [
+  "/images/services/C12.jpg",
+  "/images/services/S49.jpg",
+  "/images/services/T9_5.jpg",
+  "/images/services/T9_6.jpg"
+ ],
+ "sound-lighting/event-lighting-arrangements": [
+  "/images/services/S2.jpg",
+  "/images/services/S21.jpg",
+  "/images/services/S18.jpg",
+  "/images/services/T10_1.jpg"
+ ],
+ "festivals/pongal-celebration": [
+  "/images/services/F124.jpg",
+  "/images/services/T10_2.jpg",
+  "/images/services/T10_3.jpg",
+  "/images/services/T10_4.jpg"
+ ],
+ "festivals/ganesh-chaturthi-celebration": [
+  "/images/services/F135.jpg",
+  "/images/services/T10_5.jpg",
+  "/images/services/T10_6.jpg",
+  "/images/services/T11_1.jpg"
+ ],
+ "family/poojas-and-homas": [
+  "/images/services/N_pooja.jpg",
+  "/images/services/S4_1.jpg",
+  "/images/services/S4_2.jpg",
+  "/images/services/S4_3.jpg"
+ ],
+ "corporate/graduation-and-farewell-event": [
+  "/images/services/T1_3.jpg",
+  "/images/services/T1_4.jpg",
+  "/images/services/T1_5.jpg",
+  "/images/services/N_t2.jpg"
+ ],
+ "corporate/community-celebration-and-carnival": [
+  "/images/services/T1_6.jpg",
+  "/images/services/T2_1.jpg",
+  "/images/services/T2_2.jpg",
+  "/images/services/N_t3.jpg"
+ ],
+ "decor/bouquet-arrangements": [
+  "/images/services/T4_3.jpg",
+  "/images/services/T4_4.jpg",
+  "/images/services/N_t4.jpg",
+  "/images/services/N_t19.jpg"
+ ],
+ "decor/anniversary-bike-and-car-decorations": [
+  "/images/services/T4_5.jpg",
+  "/images/services/T4_6.jpg",
+  "/images/services/N_t5.jpg",
+  "/images/services/N_t10.jpg"
+ ],
+ "photography/candid-photography": [
+  "/images/services/T6_2.jpg",
+  "/images/services/T6_3.jpg",
+  "/images/services/T6_4.jpg",
+  "/images/services/N_t6.jpg"
+ ],
+ "photography/baby-photography": [
+  "/images/services/T6_5.jpg",
+  "/images/services/T6_6.jpg",
+  "/images/services/T7_1.jpg",
+  "/images/services/N_t7.jpg"
+ ],
+ "photography/baby-photo-shoot": [
+  "/images/services/T7_2.jpg",
+  "/images/services/T7_3.jpg",
+  "/images/services/T7_4.jpg",
+  "/images/services/N_t8.jpg"
+ ],
+ "photography/pre-wedding-photo-shoot": [
+  "/images/services/T7_5.jpg",
+  "/images/services/T7_6.jpg",
+  "/images/services/T8_1.jpg",
+  "/images/services/N_t9.jpg"
+ ],
+ "venue/transportation-arrangements": [
+  "/images/services/T8_5.jpg",
+  "/images/services/T8_6.jpg",
+  "/images/services/T9_1.jpg",
+  "/images/services/N_t11.jpg"
+ ],
+ "sound-lighting/microphones": [
+  "/images/services/N_t12.jpg",
+  "/images/services/N_t13.jpg",
+  "/images/services/N_t14.jpg",
+  "/images/services/N_t15.jpg"
+ ],
+ "sound-lighting/speakers": [
+  "/images/services/N2_01.jpg",
+  "/images/services/N2_02.jpg",
+  "/images/services/N2_04.jpg",
+  "/images/services/N2_05.jpg"
+ ],
+ "sound-lighting/led-ring-lights": [
+  "/images/services/N2_06.jpg",
+  "/images/services/N2_07.jpg",
+  "/images/services/N2_08.jpg",
+  "/images/services/N2_09.jpg"
+ ],
+ "festivals/diwali-celebration": [
+  "/images/services/N2_10.jpg",
+  "/images/services/N2_12.jpg",
+  "/images/services/N2_13.jpg",
+  "/images/services/T11_2.jpg"
+ ],
+ "festivals/christmas-celebration": [
+  "/images/services/N2_14.jpg",
+  "/images/services/N2_20.jpg",
+  "/images/services/N2_15.jpg",
+  "/images/services/N2_16.jpg"
+ ],
+ "festivals/festival-lighting-and-decorations": [
+  "/images/services/N2_03.jpg",
+  "/images/services/N2_11.jpg",
+  "/images/services/N2_18.jpg",
+  "/images/services/N2_19.jpg"
+ ],
+ "gifts/customised-gifts": [
+  "/images/services/T11_3.jpg",
+  "/images/services/T11_4.jpg",
+  "/images/services/T11_5.jpg",
+  "/images/services/T11_6.jpg"
+ ]
+}

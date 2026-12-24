@@ -3,7 +3,9 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ItemCard } from "@/components/Cards";
 import { Banner } from "@/components/Sections";
+import SouthIndianMenu from "@/components/SouthIndianMenu";
 import { Heading, pillLight, wrap } from "@/components/ui";
+import { withPhoto } from "@/lib/service-photos";
 import { getCatalog } from "@/lib/store";
 import { wa } from "@/lib/site";
 
@@ -39,8 +41,9 @@ export default async function Category({ params }) {
       </section>
       <section className={`${wrap} py-14`}>
         <Heading kicker="What we offer" title="Choose your services" />
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">{(await getCatalog()).services.filter((s) => s.category === c.slug).map((s) => <ItemCard key={s.id} item={s} />)}</div>
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">{(await getCatalog()).services.filter((s) => s.category === c.slug).map(withPhoto).map((s) => <ItemCard key={s.id} item={s} />)}</div>
       </section>
+      {c.slug === "catering" && <SouthIndianMenu />}
       <Banner image="/images/about.jpg" label="Need more than one?" title="Combine services in one order" text="Add services, packages and extras to your cart and send them together." href="/services" link="Explore all services" />
     </>
   );

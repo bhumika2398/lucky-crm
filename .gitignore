@@ -42,3 +42,6 @@ next-env.d.ts
 
 /data/
 !.env.example
+
+# original photo folders (chosen copies are in public/images/services)
+/public/lucky*/

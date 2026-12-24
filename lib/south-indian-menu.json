@@ -1,0 +1,555 @@
+[
+ {
+  "title": "Breakfast",
+  "dishes": [
+   {
+    "name": "Idli",
+    "image": "/images/south-indian/lux-idli.jpg"
+   },
+   {
+    "name": "Rava Idli",
+    "image": "/images/south-indian/lux-rava-idli.jpg"
+   },
+   {
+    "name": "Kotte Idli",
+    "image": "/images/south-indian/lux-kotte-idli.jpg"
+   },
+   {
+    "name": "Cup Idli",
+    "image": "/images/south-indian/lux-cup-idli.jpg"
+   },
+   {
+    "name": "Paddu",
+    "image": "/images/south-indian/lux-paddu.jpg"
+   },
+   {
+    "name": "Masala Idli",
+    "image": "/images/south-indian/lux-masala-idli.jpg"
+   },
+   {
+    "name": "Dosa",
+    "image": "/images/south-indian/lux-dosa.jpg"
+   },
+   {
+    "name": "Masala Dosa",
+    "image": "/images/south-indian/lux-masala-dosa.jpg"
+   },
+   {
+    "name": "Baby Masala Dosa",
+    "image": "/images/south-indian/lux-baby-masala-dosa.jpg"
+   },
+   {
+    "name": "Ragi Dosa",
+    "image": "/images/south-indian/lux-ragi-dosa.jpg"
+   },
+   {
+    "name": "Pesarat Dosa",
+    "image": "/images/south-indian/lux-pesarat-dosa.jpg"
+   },
+   {
+    "name": "Palak Dosa",
+    "image": "/images/south-indian/lux-palak-dosa.jpg"
+   },
+   {
+    "name": "Cucumber Dosa",
+    "image": "/images/south-indian/lux-cucumber-dosa.jpg"
+   },
+   {
+    "name": "Chutney Pudi Dosa",
+    "image": "/images/south-indian/lux-chutney-pudi-dosa.jpg"
+   },
+   {
+    "name": "Spring Dosa",
+    "image": "/images/south-indian/lux-spring-dosa.jpg"
+   },
+   {
+    "name": "Dry Fruit Dosa",
+    "image": "/images/south-indian/lux-dry-fruit-dosa.jpg"
+   },
+   {
+    "name": "Pongal",
+    "image": "/images/south-indian/lux-pongal.jpg"
+   },
+   {
+    "name": "Sweet Pongal",
+    "image": "/images/south-indian/lux-sweet-pongal.jpg"
+   },
+   {
+    "name": "Shavige Bath",
+    "image": "/images/south-indian/lux-shavige-bath.jpg"
+   },
+   {
+    "name": "Khara Bath",
+    "image": "/images/south-indian/lux-khara-bath.jpg"
+   },
+   {
+    "name": "Gojjavalakki",
+    "image": "/images/south-indian/lux-gojjavalakki.jpg"
+   },
+   {
+    "name": "Rava Vangibath",
+    "image": "/images/south-indian/lux-rava-vangibath.jpg"
+   },
+   {
+    "name": "Rice Bath",
+    "image": "/images/south-indian/lux-rice-bath.jpg"
+   },
+   {
+    "name": "Idiappam",
+    "image": "/images/south-indian/lux-idiappam.jpg"
+   },
+   {
+    "name": "Appam",
+    "image": "/images/south-indian/lux-appam.jpg"
+   },
+   {
+    "name": "Medu Vada",
+    "image": "/images/south-indian/lux-medu-vada.jpg"
+   },
+   {
+    "name": "Rasam Vada",
+    "image": "/images/south-indian/lux-rasam-vada.jpg"
+   },
+   {
+    "name": "Mysore Bonda",
+    "image": "/images/south-indian/lux-mysore-bonda.jpg"
+   },
+   {
+    "name": "Bonda Soup",
+    "image": "/images/south-indian/lux-bonda-soup.jpg"
+   },
+   {
+    "name": "Habbe Vada",
+    "image": "/images/south-indian/lux-habbe-vada.jpg"
+   },
+   {
+    "name": "Soppina Bonda",
+    "image": "/images/south-indian/lux-soppina-bonda.jpg"
+   },
+   {
+    "name": "Kesari Bath",
+    "image": "/images/south-indian/lux-kesari-bath.jpg"
+   },
+   {
+    "name": "Shavige Kesari Bath",
+    "image": "/images/south-indian/lux-shavige-kesari-bath.jpg"
+   },
+   {
+    "name": "Kashi Halwa",
+    "image": "/images/south-indian/lux-kashi-halwa.jpg"
+   },
+   {
+    "name": "Filter Coffee",
+    "image": "/images/south-indian/lux-filter-coffee.jpg"
+   },
+   {
+    "name": "Chutney Varieties",
+    "image": "/images/south-indian/lux-chutney-varieties.jpg"
+   },
+   {
+    "name": "Sambar Varieties",
+    "image": "/images/south-indian/lux-sambar-varieties.jpg"
+   },
+   {
+    "name": "Sagu Varieties",
+    "image": "/images/south-indian/lux-sagu-varieties.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Rotis",
+  "dishes": [
+   {
+    "name": "Ragi Roti",
+    "image": "/images/south-indian/lux-ragi-roti.jpg"
+   },
+   {
+    "name": "Akki Roti",
+    "image": "/images/south-indian/lux-akki-roti.jpg"
+   },
+   {
+    "name": "Jolada Roti",
+    "image": "/images/south-indian/lux-jolada-roti.jpg"
+   },
+   {
+    "name": "Ragi Mudde",
+    "image": "/images/south-indian/lux-ragi-mudde.jpg"
+   },
+   {
+    "name": "Kerala Parota",
+    "image": "/images/south-indian/lux-kerala-parota.jpg"
+   },
+   {
+    "name": "Chapathi",
+    "image": "/images/south-indian/lux-chapathi.jpg"
+   },
+   {
+    "name": "Poori",
+    "image": "/images/south-indian/lux-poori.jpg"
+   },
+   {
+    "name": "Bili Holige",
+    "image": "/images/south-indian/lux-bili-holige.jpg"
+   },
+   {
+    "name": "Masala Chapathi",
+    "image": "/images/south-indian/lux-masala-chapathi.jpg"
+   },
+   {
+    "name": "Menthya Chapathi",
+    "image": "/images/south-indian/lux-menthya-chapathi.jpg"
+   },
+   {
+    "name": "Special Zunkha",
+    "image": "/images/south-indian/lux-special-zunkha.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Rice",
+  "dishes": [
+   {
+    "name": "Bisibele Bath",
+    "image": "/images/south-indian/lux-bisibele-bath.jpg"
+   },
+   {
+    "name": "Puliogare",
+    "image": "/images/south-indian/lux-puliogare.jpg"
+   },
+   {
+    "name": "Vangibath",
+    "image": "/images/south-indian/lux-vangibath.jpg"
+   },
+   {
+    "name": "Lemon Chitranna",
+    "image": "/images/south-indian/lux-lemon-chitranna.jpg"
+   },
+   {
+    "name": "Curd Rice",
+    "image": "/images/south-indian/lux-curd-rice.jpg"
+   },
+   {
+    "name": "Mango Chitranna",
+    "image": "/images/south-indian/lux-mango-chitranna.jpg"
+   },
+   {
+    "name": "Special Chitranna",
+    "image": "/images/south-indian/lux-special-chitranna.jpg"
+   },
+   {
+    "name": "Coconut Rice",
+    "image": "/images/south-indian/lux-coconut-rice.jpg"
+   },
+   {
+    "name": "Pepper Rice",
+    "image": "/images/south-indian/lux-pepper-rice.jpg"
+   },
+   {
+    "name": "Hasi Masala Dhum Vangi",
+    "image": "/images/south-indian/lux-hasi-masala-dhum-vangi.jpg"
+   },
+   {
+    "name": "Veg Pulav / Peas Pulav",
+    "image": "/images/south-indian/lux-veg-pulav-peas-pulav.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Sambar, rasam and sides",
+  "dishes": [
+   {
+    "name": "Sambar",
+    "image": "/images/south-indian/lux-sambar.jpg"
+   },
+   {
+    "name": "Mysore Rasam",
+    "image": "/images/south-indian/lux-mysore-rasam.jpg"
+   },
+   {
+    "name": "Palya (Poriyal)",
+    "image": "/images/south-indian/lux-palya-poriyal.jpg"
+   },
+   {
+    "name": "Avial",
+    "image": "/images/south-indian/lux-avial.jpg"
+   },
+   {
+    "name": "Veg. Kootu",
+    "image": "/images/south-indian/lux-veg-kootu.jpg"
+   },
+   {
+    "name": "Bendi Fry",
+    "image": "/images/south-indian/lux-bendi-fry.jpg"
+   },
+   {
+    "name": "Curd",
+    "image": "/images/south-indian/lux-curd.jpg"
+   },
+   {
+    "name": "Papad",
+    "image": "/images/south-indian/lux-papad.jpg"
+   },
+   {
+    "name": "Mango Pickle",
+    "image": "/images/south-indian/lux-mango-pickle.jpg"
+   },
+   {
+    "name": "Pepper Rasam",
+    "image": "/images/south-indian/lux-pepper-rasam.jpg"
+   },
+   {
+    "name": "Nimbu Rasam",
+    "image": "/images/south-indian/lux-nimbu-rasam.jpg"
+   },
+   {
+    "name": "Pineapple Rasam",
+    "image": "/images/south-indian/lux-pineapple-rasam.jpg"
+   },
+   {
+    "name": "Soppina Huli",
+    "image": "/images/south-indian/lux-soppina-huli.jpg"
+   },
+   {
+    "name": "Majjige Huli",
+    "image": "/images/south-indian/lux-majjige-huli.jpg"
+   },
+   {
+    "name": "Morkolambu",
+    "image": "/images/south-indian/lux-morkolambu.jpg"
+   },
+   {
+    "name": "Vathe Kolambu",
+    "image": "/images/south-indian/lux-vathe-kolambu.jpg"
+   },
+   {
+    "name": "Pappu Koora",
+    "image": "/images/south-indian/lux-pappu-koora.jpg"
+   },
+   {
+    "name": "South Indian Dal",
+    "image": "/images/south-indian/lux-south-indian-dal.jpg"
+   },
+   {
+    "name": "Side Kootu / Kalu Husali",
+    "image": "/images/south-indian/lux-side-kootu-kalu-husali.jpg"
+   },
+   {
+    "name": "Mixed Veg. Palya",
+    "image": "/images/south-indian/lux-mixed-veg-palya.jpg"
+   },
+   {
+    "name": "Khara Pachadi",
+    "image": "/images/south-indian/lux-khara-pachadi.jpg"
+   },
+   {
+    "name": "Molkae Hesarukalu",
+    "image": "/images/south-indian/lux-molkae-hesarukalu.jpg"
+   },
+   {
+    "name": "Gongura Chutney",
+    "image": "/images/south-indian/lux-gongura-chutney.jpg"
+   },
+   {
+    "name": "Yennegai",
+    "image": "/images/south-indian/lux-yennegai.jpg"
+   },
+   {
+    "name": "Tondekai-65",
+    "image": "/images/south-indian/lux-tondekai-65.jpg"
+   },
+   {
+    "name": "Tondekai Kabul",
+    "image": "/images/south-indian/lux-tondekai-kabul.jpg"
+   },
+   {
+    "name": "SuvarnaGadde Chilli",
+    "image": "/images/south-indian/lux-suvarnagadde-chilli.jpg"
+   },
+   {
+    "name": "SuvarnaGadde Chops",
+    "image": "/images/south-indian/lux-suvarnagadde-chops.jpg"
+   },
+   {
+    "name": "Alu Finger",
+    "image": "/images/south-indian/lux-alu-finger.jpg"
+   },
+   {
+    "name": "Alu Masala Palya",
+    "image": "/images/south-indian/lux-alu-masala-palya.jpg"
+   },
+   {
+    "name": "Rice, Tomato, Pudina and Masala Papad",
+    "image": "/images/south-indian/lux-rice-tomato-pudina-and-masala-papad.jpg"
+   },
+   {
+    "name": "Limbu Pickle",
+    "image": "/images/south-indian/lux-limbu-pickle.jpg"
+   },
+   {
+    "name": "Avagal Pickle",
+    "image": "/images/south-indian/lux-avagal-pickle.jpg"
+   },
+   {
+    "name": "Gongura Pickle",
+    "image": "/images/south-indian/lux-gongura-pickle.jpg"
+   },
+   {
+    "name": "Vegetable Pickle",
+    "image": "/images/south-indian/lux-vegetable-pickle.jpg"
+   },
+   {
+    "name": "Mango Midi",
+    "image": "/images/south-indian/lux-mango-midi.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Sweets",
+  "dishes": [
+   {
+    "name": "Mysore Pak",
+    "image": "/images/south-indian/lux-mysore-pak.jpg"
+   },
+   {
+    "name": "Coconut Holige",
+    "image": "/images/south-indian/lux-coconut-holige.jpg"
+   },
+   {
+    "name": "Payasa",
+    "image": "/images/south-indian/lux-payasa.jpg"
+   },
+   {
+    "name": "Chiroti",
+    "image": "/images/south-indian/lux-chiroti.jpg"
+   },
+   {
+    "name": "Badusha",
+    "image": "/images/south-indian/lux-badusha.jpg"
+   },
+   {
+    "name": "Jangeer",
+    "image": "/images/south-indian/lux-jangeer.jpg"
+   },
+   {
+    "name": "Jilebi",
+    "image": "/images/south-indian/lux-jilebi.jpg"
+   },
+   {
+    "name": "Ladu",
+    "image": "/images/south-indian/lux-ladu.jpg"
+   },
+   {
+    "name": "Besan Ladu",
+    "image": "/images/south-indian/lux-besan-ladu.jpg"
+   },
+   {
+    "name": "Jamun",
+    "image": "/images/south-indian/lux-jamun.jpg"
+   },
+   {
+    "name": "Sohan Papadi",
+    "image": "/images/south-indian/lux-sohan-papadi.jpg"
+   },
+   {
+    "name": "Chandra Kala",
+    "image": "/images/south-indian/lux-chandra-kala.jpg"
+   },
+   {
+    "name": "Pootha Rekalu",
+    "image": "/images/south-indian/lux-pootha-rekalu.jpg"
+   },
+   {
+    "name": "Dharwad Peda",
+    "image": "/images/south-indian/lux-dharwad-peda.jpg"
+   },
+   {
+    "name": "Peni / Kesar Peni",
+    "image": "/images/south-indian/lux-peni-kesar-peni.jpg"
+   },
+   {
+    "name": "Chandra Hara",
+    "image": "/images/south-indian/lux-chandra-hara.jpg"
+   },
+   {
+    "name": "Badam Puri",
+    "image": "/images/south-indian/lux-badam-puri.jpg"
+   },
+   {
+    "name": "Milk Mysore Pak",
+    "image": "/images/south-indian/lux-milk-mysore-pak.jpg"
+   },
+   {
+    "name": "Tri Murthy",
+    "image": "/images/south-indian/lux-tri-murthy.jpg"
+   },
+   {
+    "name": "Surya Kala",
+    "image": "/images/south-indian/lux-surya-kala.jpg"
+   },
+   {
+    "name": "Bele Holige",
+    "image": "/images/south-indian/lux-bele-holige.jpg"
+   },
+   {
+    "name": "Kadle Bele Holige",
+    "image": "/images/south-indian/lux-kadle-bele-holige.jpg"
+   },
+   {
+    "name": "2 in 1 Holige",
+    "image": "/images/south-indian/lux-2-in-1-holige.jpg"
+   },
+   {
+    "name": "Anjoor Holige",
+    "image": "/images/south-indian/lux-anjoor-holige.jpg"
+   },
+   {
+    "name": "Dry Fruit Holige",
+    "image": "/images/south-indian/lux-dry-fruit-holige.jpg"
+   },
+   {
+    "name": "4 in 1 Holige",
+    "image": "/images/south-indian/lux-4-in-1-holige.jpg"
+   },
+   {
+    "name": "Dry Fruit Payasa",
+    "image": "/images/south-indian/lux-dry-fruit-payasa.jpg"
+   },
+   {
+    "name": "Gasagase Payasa",
+    "image": "/images/south-indian/lux-gasagase-payasa.jpg"
+   },
+   {
+    "name": "Sabbakki Payasa",
+    "image": "/images/south-indian/lux-sabbakki-payasa.jpg"
+   },
+   {
+    "name": "Jackfruit Payasa",
+    "image": "/images/south-indian/lux-jackfruit-payasa.jpg"
+   },
+   {
+    "name": "Lichi Payasa",
+    "image": "/images/south-indian/lux-lichi-payasa.jpg"
+   },
+   {
+    "name": "Godhi Payasa",
+    "image": "/images/south-indian/lux-godhi-payasa.jpg"
+   },
+   {
+    "name": "Tender Coconut Payasa",
+    "image": "/images/south-indian/lux-tender-coconut-payasa.jpg"
+   },
+   {
+    "name": "Anut Unde",
+    "image": "/images/south-indian/lux-anut-unde.jpg"
+   },
+   {
+    "name": "Dry Fruit Laddu",
+    "image": "/images/south-indian/lux-dry-fruit-laddu.jpg"
+   },
+   {
+    "name": "Godhi Huggi",
+    "image": "/images/south-indian/lux-godhi-huggi.jpg"
+   }
+  ]
+ }
+]

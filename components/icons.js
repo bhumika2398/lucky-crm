@@ -1,3 +1,7 @@
+import { Dancing_Script } from "next/font/google";
+
+const script = Dancing_Script({ subsets: ["latin"], weight: "700" });
+
 const paths = {
   search: <><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></>,
   user: <><circle cx="12" cy="8" r="4" /><path d="M4 21a8 8 0 0 1 16 0" /></>,
@@ -33,11 +37,11 @@ export default function Icon({ name, className = "size-5" }) {
 
 export function Logo({ light = false }) {
   return (
-    <span className="flex items-center gap-2.5 font-display uppercase leading-none">
+    <span className="flex items-center gap-2.5 leading-none">
       <span className="size-9 shrink-0 rounded-full border-[3px] border-white bg-[conic-gradient(#470105_25%,#fff_0_50%,#470105_0_75%,#fff_0)] shadow-[0_0_0_2px_#470105]" />
       <span>
-        <span className="block text-[10px] tracking-[0.35em]">Oneclick</span>
-        <span className={`block text-xl font-bold tracking-wider ${light ? "text-white" : "text-brand"}`}>By Lucky</span>
+        <span className="block font-display text-[10px] uppercase tracking-[0.35em]">Oneclick</span>
+        <span className={`${script.className} block text-2xl ${light ? "text-white" : "text-brand"}`}>By Lucky</span>
       </span>
     </span>
   );

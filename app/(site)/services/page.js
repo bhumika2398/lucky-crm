@@ -2,6 +2,7 @@ import Image from "next/image";
 import { Suspense } from "react";
 import Browser from "@/components/Browser";
 import { wrap } from "@/components/ui";
+import { withPhoto } from "@/lib/service-photos";
 import { getCatalog } from "@/lib/store";
 
 export const metadata = { title: "Services" };
@@ -21,7 +22,7 @@ export default async function Services() {
       </section>
       <section className={`${wrap} py-12`}>
         <Suspense>
-          <Browser items={services} groups={categories.map((c) => [c.slug, c.title])} groupKey="category" groupLabel="Category" />
+          <Browser items={services.map(withPhoto)} groups={categories.map((c) => [c.slug, c.title])} groupKey="category" groupLabel="Category" />
         </Suspense>
       </section>
     </>

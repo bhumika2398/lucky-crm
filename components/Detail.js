@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { money } from "@/lib/catalog";
+import { extraPhotos, hasPhotos, withPhoto } from "@/lib/service-photos";
 import { getCatalog } from "@/lib/store";
 import { site } from "@/lib/site";
 import { AddToCart } from "./cart";
@@ -18,10 +19,10 @@ export default async function Detail({ item, back, backLabel }) {
     <>
       <section className={`${wrap} grid items-start gap-10 py-12 lg:grid-cols-2`}>
         <div>
-          <ImageSlot src={item.image} alt={item.name} sizes="(min-width: 1024px) 50vw, 100vw" className="aspect-[4/3] rounded-2xl" />
-          <div className="mt-3 grid grid-cols-3 gap-3">
-            {[1, 2, 3].map((n) => <ImageSlot key={n} src="" alt={`${n}`} className="aspect-square rounded-xl" />)}
-          </div>
+          <ImageSlot src={withPhoto(item).image} alt={item.name} sizes="(min-width: 1024px) 50vw, 100vw" className="aspect-[4/3] rounded-2xl" />
+          {(!hasPhotos(item.id) || extraPhotos(item.id).length > 0) && <div className="mt-3 grid grid-cols-3 gap-3">
+            {[1, 2, 3].filter((n) => !hasPhotos(item.id) || extraPhotos(item.id)[n - 1]).map((n) => <ImageSlot key={n} src={extraPhotos(item.id)[n - 1] ?? ""} alt={extraPhotos(item.id)[n - 1] ? `${item.name} photo ${n}` : `${n}`} sizes="(min-width: 1024px) 17vw, 33vw" className="aspect-square rounded-xl" />)}
+          </div>}
         </div>
         <div>
           <Link href={back} className="text-sm font-semibold">← {backLabel}</Link>
@@ -53,7 +54,7 @@ export default async function Detail({ item, back, backLabel }) {
       </section>
       <section className={`${wrap} pb-16`}>
         <h2 className="mb-5 font-display text-2xl uppercase">Add extras</h2>
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">{addons.map((a) => <ItemCard key={a.id} item={a} />)}</div>
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">{addons.map(withPhoto).map((a) => <ItemCard key={a.id} item={a} />)}</div>
       </section>
     </>
   );
