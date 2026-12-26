@@ -9,6 +9,7 @@ import ServiceCarousel from "@/components/ServiceCarousel";
 import { button, Heading, pillLight, SectionHead, wrap } from "@/components/ui";
 import OffersBanner from "@/components/OffersBanner";
 import { getCatalog } from "@/lib/store";
+import { withHomePhoto } from "@/lib/home-popular";
 
 const section = `${wrap} py-14`;
 
@@ -37,7 +38,7 @@ export default async function Home() {
           </div>
           <Link href="/services" className={`${button} !rounded-full !border-sky !bg-sky !px-8 !py-4 !text-ink`}>View all services ↗</Link>
         </div>
-        <ServiceCarousel items={popular.slice(0, 4)} />
+        <ServiceCarousel items={popular.slice(0, 4).map(withHomePhoto)} />
       </section>
       </div>
 
