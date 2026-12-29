@@ -24,6 +24,7 @@ const paths = {
   venue: <><path d="M12 6 3 12h18ZM5 12v9M19 12v9M3 21h18M12 6V2l4 1.5L12 5" /><path d="m9 21 3-6 3 6" /></>,
   "sound-lighting": <><rect x="5" y="2" width="14" height="20" rx="2" /><circle cx="12" cy="15" r="4" /><circle cx="12" cy="6.5" r="1.5" /></>,
   festivals: <><path d="M3 14h18c-1 4-4.5 6-9 6s-8-2-9-6Z" /><path d="M12 11c-2 0-3-1.3-3-3 0-2 3-5 3-5s3 3 3 5c0 1.7-1 3-3 3Z" /></>,
+  "handcrafted-decor": <><path d="M5 21V10a7 7 0 0 1 14 0v11Z" /><circle cx="12" cy="13" r="2.5" /><path d="M12 7.5V9M12 17v1.5M6.5 13H8M16 13h1.5" /></>,
   gifts: <><path d="M4 12v9h16v-9M12 8v13" /><rect x="3" y="8" width="18" height="4" rx="1" /><path d="M12 8C9 8 7 7 7 5.5S9 3 10 4s2 4 2 4 1-3 2-4 3 0 3 1.5S15 8 12 8Z" /></>,
 };
 

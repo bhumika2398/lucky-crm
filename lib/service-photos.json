@@ -376,5 +376,11 @@
   "/images/services/T11_4.jpg",
   "/images/services/T11_5.jpg",
   "/images/services/T11_6.jpg"
+ ],
+ "handcrafted-decor/hand-painted-bamboo-panels": [
+  "/images/handcrafted/hb-1.jpg",
+  "/images/handcrafted/hb-2.jpg",
+  "/images/handcrafted/hb-3.jpg",
+  "/images/handcrafted/hb-4.jpg"
  ]
 }

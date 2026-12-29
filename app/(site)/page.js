@@ -24,7 +24,7 @@ export default async function Home() {
 
       <section className={section}>
         <SectionHead kicker="Made for your moments" title="Explore our" accent="Categories" href="/services" link="View all categories" />
-        <CategoryCarousel categories={categories} />
+        <CategoryCarousel categories={categories.filter((c) => c.slug !== "handcrafted-decor")} />
       </section>
 
       <div className="bg-[linear-gradient(rgb(71_1_5/0.72),rgb(71_1_5/0.72)),url(/images/new/flowers.jpg)] bg-cover bg-center">
