@@ -90,12 +90,12 @@ export default async function Home() {
       </div>
 
       <section className={section}>
-        <SectionHead kicker="Inspiration (sample images)" title="Celebration" accent="Gallery" href="/gallery" link="View gallery" />
+        <SectionHead kicker="" title="Celebration" accent="Gallery" href="/gallery" link="View gallery" />
         <div className="grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-6">
-          {gallery.slice(0, 6).map((_, i) => (
+          {[...new Map(gallery.map((g) => [g.category, g])).values()].slice(0, 6).map((g, i) => (
             <figure key={i}>
-              <ImageSlot src={gallery[i].src} alt={gallery[i].alt} sizes="(min-width: 1024px) 16vw, 50vw" className="aspect-[4/5] rounded-2xl" />
-              <figcaption className="mt-2 text-center text-sm font-semibold">{gallery[i].category}</figcaption>
+              <ImageSlot src={g.src} alt={g.alt} sizes="(min-width: 1024px) 16vw, 50vw" className="aspect-[4/5] rounded-2xl" />
+              <figcaption className="mt-2 text-center text-sm font-semibold">{g.category}</figcaption>
             </figure>
           ))}
         </div>
